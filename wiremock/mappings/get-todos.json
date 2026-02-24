@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/todos"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": [
+      { "id": 1, "title": "Buy milk", "completed": false },
+      { "id": 2, "title": "Walk the dog", "completed": true },
+      { "id": 3, "title": "Read a book", "completed": false }
+    ]
+  }
+}

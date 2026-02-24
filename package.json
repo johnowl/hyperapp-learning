@@ -1,0 +1,23 @@
+{
+  "name": "cerebro-mule",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "docker-compose up",
+    "build": "npx rollup -c",
+    "watch": "npx rollup -c -w"
+  },
+  "author": "",
+  "private": true,
+  "dependencies": {
+    "@hyperapp/html": "^2.0.0",
+    "hyperapp": "^2.0.22"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "prettier": "^3.8.1",
+    "rollup": "^4.57.1",
+    "rollup-plugin-copy": "^3.5.0"
+  }
+}
