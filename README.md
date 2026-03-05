@@ -6,7 +6,7 @@
 npm run watch
 ```
 
-2. In another ternminal, server with Nginx via Dcoker:
+2. In another ternminal, server with Nginx via Docker:
 
 ```bash
 npm run start
